@@ -1,0 +1,20 @@
+{
+  "id": "theme-brutalist",
+  "name": "Brutalist theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Brutalist: hard black edges, square corners, orange on yellow.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "brutalist",
+        "name": "Brutalist",
+        "path": "themes/brutalist.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-brutalist"
+}
