@@ -1,17 +1,19 @@
 {
-  "atomdTheme": 2,
+  "atomdTheme": 3,
   "cssVars": {
     "theme": {
       "radius": "0px",
+      "radius-full": "0px",
       "line-thin": "2px",
       "line": "2px",
-      "line-thick": "3px",
+      "line-thick": "4px",
+      "font-sans": "Menlo",
       "surface-sidebar": "transparent",
       "surface-dock": "transparent",
       "seam-sidebar": "transparent",
       "seam-tabbar": "transparent",
       "seam-split": "transparent",
-      "tab-place": "page",
+      "tab-place": "window",
       "tab-shape": "float",
       "page-inset": "14px",
       "page-radius": "0px",
@@ -19,46 +21,169 @@
       "pane-radius": "0px",
       "page-edge": "var(--foreground)",
       "pane-edge": "var(--foreground)",
+      "popover-edge": "var(--foreground)",
+      "card-edge": "var(--foreground)",
+      "field-edge": "var(--foreground)",
+      "selected-edge": "var(--foreground)",
       "shadow-page": "5px 5px 0 0 var(--foreground)",
       "shadow-card": "4px 4px 0 0 var(--foreground)",
       "shadow-popover": "4px 4px 0 0 var(--foreground)",
       "shadow-dialog": "8px 8px 0 0 var(--foreground)",
       "shadow-float": "3px 3px 0 0 var(--foreground)",
-      "popover-edge": "var(--foreground)",
-      "card-edge": "var(--foreground)",
-      "field-edge": "var(--foreground)",
-      "selected-edge": "var(--foreground)",
-      "tab-height": "28px",
+      "shadow-tab": "3px 3px 0 0 var(--foreground)",
+      "tab-height": "26px",
       "tab-radius": "0px",
+      "tab-gap": "8px",
       "tab-active": "var(--primary)",
       "tab-active-foreground": "var(--primary-foreground)",
-      "font-sans": "Menlo"
+      "tab-foreground": "var(--foreground)",
+      "heading": "var(--foreground)",
+      "body": "var(--foreground)",
+      "icon": "var(--foreground)",
+      "sidebar-foreground": "var(--foreground)",
+      "code-foreground": "var(--foreground)",
+      "checkbox-border": "var(--foreground)",
+      "marker": "var(--foreground)",
+      "primary-foreground": "#000000",
+      "selected-foreground": "#000000",
+      "accent-foreground": "#000000",
+      "accent": "var(--selected)",
+      "search-lit": "var(--selected)",
+      "ring": "var(--foreground)",
+      "popover": "var(--background)",
+      "card": "var(--background)",
+      "palette-footer": "var(--popover)",
+      "popover-shadow": "var(--foreground)"
     },
     "light": {
       "background": "#fffdf5",
       "foreground": "#000000",
       "muted-foreground": "#3d3d3d",
+      "soft-foreground": "#3d3d3d",
+      "faint-foreground": "#8f8b7c",
+      "placeholder": "#8f8b7c",
+      "done-foreground": "#77746a",
       "primary": "#ff5c00",
-      "primary-foreground": "#000000",
+      "primary-text": "#000000",
       "border": "#000000",
       "surface-window": "#ffd84d",
       "surface-page": "#fffdf5",
+      "hover": "#ffe98f",
+      "press": "#ffd84d",
+      "selected": "#ffd84d",
       "sidebar-selected": "#ffffff",
       "sidebar-accent": "#ffe98f",
-      "tab-hover": "#ffe98f"
+      "tab-hover": "#ffe98f",
+      "field": "#ffffff",
+      "field-hover": "#ffe98f",
+      "muted": "#f4efdc",
+      "code": "#f4efdc",
+      "table-header": "#ffd84d",
+      "grid-header": "#ffd84d",
+      "switch-track": "#ffffff",
+      "selection": "#ff5c0052",
+      "mark": "#ffd84d",
+      "find-hit": "#ffd84d99",
+      "find-current": "#ff5c00a6",
+      "chip-hover": "#ffe98f",
+      "chip-press": "#ffd84d",
+      "destructive": "#d40000",
+      "success": "#007a33"
     },
     "dark": {
       "background": "#151515",
       "foreground": "#f5f5f5",
       "muted-foreground": "#c4c4c4",
+      "soft-foreground": "#c4c4c4",
+      "faint-foreground": "#7d7d7d",
+      "placeholder": "#7d7d7d",
+      "done-foreground": "#8c8c8c",
       "primary": "#ff7a1a",
-      "primary-foreground": "#000000",
+      "primary-text": "#ffd84d",
       "border": "#f5f5f5",
       "surface-window": "#2b2b2b",
       "surface-page": "#151515",
-      "sidebar-selected": "#000000",
+      "hover": "#3a3a3a",
+      "press": "#4a4a4a",
+      "selected": "#ffd84d",
+      "sidebar-selected": "#ffd84d",
       "sidebar-accent": "#3a3a3a",
-      "tab-hover": "#3a3a3a"
+      "tab-hover": "#3a3a3a",
+      "field": "#000000",
+      "field-hover": "#3a3a3a",
+      "muted": "#262626",
+      "code": "#000000",
+      "table-header": "#2b2b2b",
+      "grid-header": "#2b2b2b",
+      "switch-track": "#000000",
+      "selection": "#ff7a1a66",
+      "mark": "#ffd84d",
+      "find-hit": "#ffd84d73",
+      "find-current": "#ff7a1ab3",
+      "chip-hover": "#3a3a3a",
+      "chip-press": "#4a4a4a",
+      "destructive": "#ff5a5a",
+      "success": "#5fe08a"
+    }
+  },
+  "styles": {
+    "title": {
+      "font-weight": "800",
+      "border-bottom": "4px solid var(--foreground)",
+      "padding-bottom": "10px"
+    },
+    "h1": {
+      "font-weight": "800"
+    },
+    "h2": {
+      "font-weight": "800",
+      "border-bottom": "2px solid var(--foreground)",
+      "padding-bottom": "4px"
+    },
+    "h3": {
+      "font-weight": "700"
+    },
+    "a": {
+      "color": "var(--foreground)",
+      "text-decoration": "underline",
+      "text-decoration-color": "var(--primary)",
+      "text-underline-offset": "3px"
+    },
+    "a:hover": {
+      "color": "var(--foreground)",
+      "background-color": "var(--mark)"
+    },
+    ".dark a:hover": {
+      "color": "#000000"
+    },
+    "strong": {
+      "font-weight": "800"
+    },
+    "mark": {
+      "background-color": "var(--mark)",
+      "color": "#000000"
+    },
+    "code": {
+      "background-color": "var(--code)",
+      "border": "2px solid var(--foreground)",
+      "border-radius": "0px"
+    },
+    "pre": {
+      "background-color": "var(--code)",
+      "border": "2px solid var(--foreground)",
+      "border-radius": "0px"
+    },
+    "blockquote": {
+      "background-color": "var(--muted)",
+      "border-left": "6px solid var(--primary)",
+      "padding": "8px 14px"
+    },
+    "hr": {
+      "height": "4px",
+      "background-color": "var(--foreground)"
+    },
+    "th": {
+      "font-weight": "800"
     }
   }
 }

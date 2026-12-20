@@ -1,8 +1,8 @@
 {
   "id": "theme-brutalist",
   "name": "Brutalist theme",
-  "version": "1.0.0",
-  "minAtomdVersion": "1.7.0",
+  "version": "1.1.0",
+  "minAtomdVersion": "1.13.1",
   "description": "Brutalist: hard black edges, square corners, orange on yellow.",
   "author": "atomd",
   "api": 1,
