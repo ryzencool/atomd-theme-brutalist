@@ -1,5 +1,7 @@
 # Brutalist for atomd
 
+[简体中文](README.zh-CN.md)
+
 Brutalist: hard black edges, square corners, orange on yellow.
 
 ![Brutalist, light](previews/light.png)

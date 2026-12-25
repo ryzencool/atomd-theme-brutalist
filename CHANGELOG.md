@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Its name, description and README are in Chinese as well.
+
 ## 1.1.0
 
 - Everything follows the black ink now: text, icons, lines, links and list marks (theme contract 3); no grey or blue left over.

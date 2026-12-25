@@ -1,9 +1,17 @@
 {
   "id": "theme-brutalist",
-  "name": "Brutalist theme",
-  "version": "1.1.0",
+  "name": {
+    "en": "Brutalist theme",
+    "zh-CN": "Brutalist 主题",
+    "zh-TW": "Brutalist 主題"
+  },
+  "version": "1.1.1",
   "minAtomdVersion": "1.13.1",
-  "description": "Brutalist: hard black edges, square corners, orange on yellow.",
+  "description": {
+    "en": "Brutalist: hard black edges, square corners, orange on yellow.",
+    "zh-CN": "粗野主义：黑色硬边、直角，黄底配橙色。",
+    "zh-TW": "粗獷主義：黑色硬邊、直角，黃底配橙色。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
